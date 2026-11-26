@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="creating a valid contact form with working input fields">
+    <meta name="author" content="Okonkwo Obed Chikamso">
+    <title>Contact Form</title>
+</head>
+<body>
+     <h1>Challenge 4 </h1>
+      <form id="contact-form">
+        <fieldset>
+          <legend>Your details</legend>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+        </fieldset>
+
+        <fieldset>
+          <legend>Your message</legend>
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+      </form>
+</body>
+</html>
